@@ -1,0 +1,30 @@
+1. US axes website for reporting human rights abuses by US-armed foreign forces
+2. I spent a year of my life making an ASN.1 compiler in D
+3. PyTorch Monarch
+4. The Game Theory of How Algorithms Can Drive Up Prices
+5. VST3 audio plugin format is now MIT
+6. Google flags Immich sites as dangerous
+7. Programming with Less Than Nothing
+8. C64 Blood Money
+9. Ask HN: Does anyone have scans of these missing PC Plus issues (1991–1993)?
+10. Show HN: Deta Surf – An open source and local-first AI notebook
+11. Conflict-Free Replicated Data Types (CRDTs): Convergence Without Coordination
+12. Nango (YC W23) is hiring Staff Back end Engs (remote)
+13. Scripts I wrote that I use all the time
+14. Radios, how do they work? (2024)
+15. SpaceX disables 2,500 Starlink terminals allegedly used by Asian scam centers
+16. Which Collatz numbers do Busy Beavers simulate (if any)?
+17. Run interactive commands in Gemini CLI
+18. Accessing Max Verstappen's passport and PII through FIA bugs
+19. Willow quantum chip demonstrates verifiable quantum advantage on hardware
+20. Karpathy on DeepSeek-OCR paper: Are pixels better inputs to LLMs than text?
+21. JMAP for Calendars, Contacts and Files Now in Stalwart
+22. Ovi: Twin backbone cross-modal fusion for audio-video generation
+23. Microsoft puts Office Online Server on the chopping block
+24. Why SSA Compilers?
+25. Element: setHTML() method
+26. Play abstract strategy board games online with friends or against bots
+27. When You Get to Be Smart Writing a Macro
+28. Show HN: Silly Morse code chat app using WebSockets
+29. The first interstellar software update: The hack that saved Voyager 1 [video]
+30. A Distributed Emulation Environment for In-Memory Computing Systems
